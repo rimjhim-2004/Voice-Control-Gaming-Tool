@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Voice-Controlled Skill Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Voice-Controlled Learning Game</h1>
+  </header>
+
+  <main>
+    <div id="game-area">
+      <p>Say "Start Game" to begin your task!</p>
+    </div>
+
+    <div id="score-area">
+      <h3>Score: <span id="score">0</span></h3>
+    </div>
+
+    <div id="status">
+      Waiting for voice input...
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Skill Learning Game</p>
+  </footer>
+
+  <script src="utils/voiceHandler.js"></script>
+  <script src="components/gameTask.js"></script>
+  <script src="components/scoreBoard.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
